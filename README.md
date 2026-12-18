@@ -29,7 +29,7 @@ dados brutos → limpeza → transformação → análise → indicadores → vi
 
 - **Conversão pela cotação do dia do pedido.** Na `FactCurrencyRate`, `AverageRate` é quantos dólares vale 1 real; por isso `R$ = USD / AverageRate`.
 - **Recorte 2011–2013 na própria view.** A base tem 2010 com poucos dias de venda e 2014 só com janeiro; a view filtra de 01/01/2011 a 31/12/2013 (anos civis completos).
-- **Revenda sem dezembro/2013.** A última venda da Revenda na base é de 29/11/2013. A Internet tem os 36 meses; a nota aparece no relatório.
+- **Revenda sem dezembro/2013.** A última venda da Revenda na base é de 29/11/2013. A Internet tem os 36 meses.
 - **Crescimento só entre anos inteiros.** O `Crescimento % a.a.` fica em branco quando o período atual ou o do ano anterior não está completo na base (por isso 2011 aparece como "s/ comparação").
 - **Um ano por vez.** O filtro de Ano é de seleção única (abre em 2013), para os gráficos mensais nunca somarem anos diferentes; a tabela "Resumo por Ano e Canal" ignora esse filtro e mostra os três anos lado a lado.
 - **Tudo em português na origem.** País, região e continente chegam traduzidos da view (`CASE` no SQL).
